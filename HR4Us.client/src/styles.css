@@ -1,1 +1,36 @@
-/* You can add global styles to this file, and also import other style files */
+You can add global styles to this file, and also import other style files
+
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
+
+mat-card{
+    margin: 2%;
+    text-align: left;
+    width: 50%;
+    margin-left: 25%;
+    border: 2% solid #ccc;
+}
+
+.mat-50{
+    margin: 2%;
+    width: 48%;
+}
+
+.div-50{
+    margin: 2%;
+    width: 48%;
+    display: inline
+}
+
+.mat-mdc-raised-button{
+    width: 100%;
+}
+
+button{
+    margin: 2px;
+}
+
+.mat-mdc-form-field {
+    width: 98%;
+    margin: 1%;
+}
