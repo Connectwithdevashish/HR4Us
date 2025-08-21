@@ -1,7 +1,17 @@
-.vs
-.vscode
 
+# Ignore per-user VS/solution files
+*.user
+*.suo
+*.csproj.user
+
+# VS cache and build outputs
+.vs/
+.vscode
+HR4Us.Client/.vscode
+Migrations
 bin/
 obj/
 
-HR4Us.Client/.vscode
+# Logs
+Logs/
+*.log
