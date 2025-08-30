@@ -7,17 +7,6 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Compile Remove="Repos\CustomerRepo\RepoContainer\**" />
-    <Compile Remove="Repos\CustomerRepo\RepoServices\**" />
-    <Content Remove="Repos\CustomerRepo\RepoContainer\**" />
-    <Content Remove="Repos\CustomerRepo\RepoServices\**" />
-    <EmbeddedResource Remove="Repos\CustomerRepo\RepoContainer\**" />
-    <EmbeddedResource Remove="Repos\CustomerRepo\RepoServices\**" />
-    <None Remove="Repos\CustomerRepo\RepoContainer\**" />
-    <None Remove="Repos\CustomerRepo\RepoServices\**" />
-  </ItemGroup>
-
-  <ItemGroup>
     <PackageReference Include="Microsoft.EntityFrameworkCore" Version="9.0.8" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="9.0.8">
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
